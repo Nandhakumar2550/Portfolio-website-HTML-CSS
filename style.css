@@ -66,3 +66,52 @@ button{
     width:300px;
     border-radius:50%;
 }
+.about{
+    padding:60px 10%;
+    text-align:center;
+    background:white;
+}
+
+.about h2{
+    margin-bottom:20px;
+    font-size:35px;
+}
+
+.about p{
+    font-size:18px;
+    line-height:1.8;
+    width:80%;
+    margin:auto;
+}
+
+.skills{
+    padding:60px 10%;
+    background:#f8f8f8;
+}
+
+.skills h2{
+    text-align:center;
+    margin-bottom:30px;
+    font-size:35px;
+}
+
+.skill-container{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.skill-card{
+    background:white;
+    padding:20px 30px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+    font-size:18px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.skill-card:hover{
+    transform:translateY(-10px);
+}

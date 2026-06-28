@@ -13,16 +13,17 @@
         <nav>
             <h2 class="logo">Nandhakumar</h2>
             <ul>
-                <li><a href="#">Home</a></li>
+                <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
     </header>
 
     <!-- Hero Section -->
-    <section class="hero">
+    <section id="home" class="hero">
         <div class="hero-text">
             <h1>Hello, I'm Nandhakumar</h1>
             <p>MERN Stack Developer</p>
@@ -30,7 +31,7 @@
         </div>
 
         <div class="hero-image">
-            <img src="images/profile.png" alt="Profile">
+            <img src="images/profile.jpg" alt="Profile">
         </div>
     </section>
 
@@ -66,27 +67,38 @@
 
             <div class="project-card">
                 <h3>Hospital Management System</h3>
-                <p>
-                    Built using Spring Boot, MySQL, JWT Authentication, and REST APIs.
-                </p>
+                <p>Built using Spring Boot, MySQL, JWT Authentication, and REST APIs.</p>
             </div>
 
             <div class="project-card">
                 <h3>Tourist Behaviour Analysis</h3>
-                <p>
-                    Built with Python, Machine Learning, and Power BI dashboard.
-                </p>
+                <p>Built with Python, Machine Learning, and Power BI dashboard.</p>
             </div>
 
             <div class="project-card">
                 <h3>Fundoo Notes</h3>
-                <p>
-                    Notes application with authentication, CRUD operations, and database integration.
-                </p>
+                <p>Notes application with authentication, CRUD operations, and database integration.</p>
             </div>
 
         </div>
     </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2>Contact Me</h2>
+
+        <form>
+            <input type="text" placeholder="Enter your name">
+            <input type="email" placeholder="Enter your email">
+            <textarea rows="5" placeholder="Enter your message"></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Nandhakumar. All Rights Reserved.</p>
+    </footer>
 
 </body>
 </html>

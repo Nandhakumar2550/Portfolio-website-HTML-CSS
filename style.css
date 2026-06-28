@@ -13,6 +13,8 @@ body{
 header{
     background:#222;
     padding:20px;
+    position:sticky;
+    top:0;
 }
 
 nav{
@@ -38,7 +40,7 @@ nav ul li a{
     text-decoration:none;
 }
 
-/* Hero Section */
+/* Hero */
 .hero{
     display:flex;
     justify-content:space-around;
@@ -69,7 +71,7 @@ button{
     border-radius:50%;
 }
 
-/* About Section */
+/* About */
 .about{
     padding:60px 10%;
     text-align:center;
@@ -86,7 +88,7 @@ button{
     line-height:1.8;
 }
 
-/* Skills Section */
+/* Skills */
 .skills{
     padding:60px 10%;
     background:#f8f8f8;
@@ -95,7 +97,6 @@ button{
 .skills h2{
     text-align:center;
     margin-bottom:30px;
-    font-size:35px;
 }
 
 .skill-container{
@@ -117,7 +118,7 @@ button{
     transform:translateY(-10px);
 }
 
-/* Projects Section */
+/* Projects */
 .projects{
     padding:60px 10%;
     background:white;
@@ -126,7 +127,6 @@ button{
 .projects h2{
     text-align:center;
     margin-bottom:30px;
-    font-size:35px;
 }
 
 .project-container{
@@ -153,6 +153,64 @@ button{
     margin-bottom:15px;
 }
 
-.project-card p{
-    line-height:1.6;
+/* Contact */
+.contact{
+    padding:60px 10%;
+    background:#f8f8f8;
+}
+
+.contact h2{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+form{
+    width:50%;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+form input,
+form textarea{
+    padding:15px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+/* Footer */
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* Responsive Design */
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+    }
+
+    nav ul{
+        margin-top:15px;
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .hero{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .hero-image img{
+        width:200px;
+        margin-top:20px;
+    }
+
+    form{
+        width:100%;
+    }
 }
